@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime World</title>
+    <link rel="stylesheet" href="style_film.css">
+</head>
+<body id="accueil">
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="nav-container">
+            <h1 class="logo">Anime World</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#" onclick="resetPage()">Accueil</a></li>
+                    <li><a href="#" onclick="toggleInfo()">Info</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Barre de recherche -->
+        <section class="search-container">
+            <input type="text" id="searchInput" placeholder="Rechercher un anime..." onkeyup="filterMangas()">
+        </section>
+
+        <!-- Info Box -->
+        <div id="infoBox" class="info-box">
+            <p><strong>Date de création :</strong> 17/01/26</p>
+            <p><strong>Créé par :</strong> Charles Alexis</p>
+            <p><strong>Niveau :</strong> Lycéen en seconde</p>
+        </div>
+
+        <!-- Menu catégories -->
+        <div class="category-menu">
+            <button onclick="filterCategory('all')">Tous</button>
+            <button onclick="filterCategory('Action')">Action</button>
+            <button onclick="filterCategory('Aventure')">Aventure</button>
+            <button onclick="filterCategory('Sport')">Sport</button>
+            <button onclick="filterCategory('Fantastique')">Fantastique</button>
+            <button onclick="filterCategory('Shonen')">Shonen</button>
+            <button onclick="filterCategory('Romance')">Romance</button>
+            <button onclick="filterCategory('Comédie')">Comédie</button>
+        </div>
+
+        <!-- Liste des mangas -->
+        <section class="manga-list" id="mangaList">
+
+            <!-- Jujutsu Kaisen -->
+<div class="manga-card" data-category="Shonen" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/jujutsu-kaisen/" target="_blank">
+        <img src="jujutsu.jpg" alt="Jujutsu Kaisen">
+    </a>
+    <h2>Jujutsu Kaisen</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Yuji Itadori rejoint une organisation d’exorcistes pour lutter contre des malédictions menaçant l’humanité.</p>
+</div>
+
+<!-- Haikyuu!! -->
+<div class="manga-card" data-category="Sport" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/haikyuu/" target="_blank">
+        <img src="haiku.jpg" alt="Haikyuu!!">
+    </a>
+    <h2>Haikyuu!!</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Un lycéen passionné de volley‑ball se bat pour mener son équipe vers les sommets des compétitions nationales.</p>
+</div>
+
+<!-- Re:Monster -->
+<div class="manga-card" data-category="Fantastique" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/re-monster/" target="_blank">
+        <img src="remonster.jpg" alt="Re:Monster">
+    </a>
+    <h2>Re:Monster</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Renié par la mort, un homme renaît en gobelin et gagne en puissance en absorbant les capacités de ce qu’il mange.</p>
+</div>
+
+<!-- One Piece -->
+<div class="manga-card" data-category="Aventure" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/one-piece/" target="_blank">
+        <img src="onepiece.jpg" alt="One Piece">
+    </a>
+    <h2>One Piece</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Luffy et son équipage voguent sur Grand Line pour trouver le trésor légendaire et réaliser leurs rêves.</p>
+</div>
+
+<!-- Attaque des Titans -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/shingeki-no-kyojin/" target="_blank">
+        <img src="attacktitan.jpg" alt="Attaque des Titans">
+    </a>
+    <h2>Attaque des Titans</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Dans un monde où l’humanité est enfermée derrière des murs, Eren et ses amis affrontent des géants carnivores appelés Titans.</p>
+</div>
+
+<!-- Solo Leveling -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/solo-leveling/" target="_blank">
+        <img src="sololeveling.jpg" alt="Solo Leveling">
+    </a>
+    <h2>Solo Leveling</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Un chasseur faible devient de plus en plus fort après avoir obtenu une mystérieuse interface qui augmente ses capacités.</p>
+</div>
+
+<!-- Hunter x Hunter -->
+<div class="manga-card" data-category="Aventure" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/hunter-x-hunter/" target="_blank">
+        <img src="hunterxhunter.jpg" alt="Hunter x Hunter">
+    </a>
+    <h2>Hunter x Hunter</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Gon part à l’aventure pour devenir Hunter comme son père et vit des aventures extraordinaires avec ses amis.</p>
+</div>
+
+<!-- Beast Tamer -->
+<div class="manga-card" data-category="Fantastique" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/beast-tamer/" target="_blank">
+        <img src="beasttamer.jpg" alt="Beast Tamer">
+    </a>
+    <h2>Beast Tamer</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Un héros réincarné dans un monde magique utilise son don pour apprivoiser et combattre avec des créatures puissantes.</p>
+</div>
+
+<!-- Mashle -->
+<div class="manga-card" data-category="Shonen" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/mashle/" target="_blank">
+        <img src="mashle.jpg" alt="Mashle">
+    </a>
+    <h2>Mashle: Magic and Muscles</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Dans un monde magique, Mash se démarque sans magie grâce à sa force surhumaine et son humour décalé.</p>
+</div>
+
+<!-- Chainsaw Man -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/chainsaw-man/" target="_blank">
+        <img src="chainsawman.jpg" alt="Chainsaw Man">
+    </a>
+    <h2>Chainsaw Man</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Denji, fusionné avec son démon Pochita, devient Chainsaw Man pour combattre des démons terrifiants.</p>
+</div>
+<!-- Dandadan -->
+<div class="manga-card" data-category="Fantastique" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/dandadan/" target="_blank">
+        <img src="dandadan.jpg" alt="Dandadan">
+    </a>
+    <h2>Dandadan</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Yû et Momo mêlent science et surnaturel pour affronter esprits et extraterrestres dans une aventure explosive.</p>
+</div>
+
+<!-- I Will Parry All -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/i-will-parry-all/" target="_blank">
+        <img src="iwillparryall.jpg" alt="I Will Parry All">
+    </a>
+    <h2>I Will Parry All</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Un héros déterminé à maîtriser toutes les techniques adverses dans des combats sans merci.</p>
+</div>
+
+<!-- Kuroko no Basket -->
+<div class="manga-card" data-category="Sport" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/kuroko-no-basket/" target="_blank">
+        <img src="kurokonobasket.jpg" alt="Kuroko no Basket">
+    </a>
+    <h2>Kuroko no Basket</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Dans le lycée Seirin, Kuroko, un joueur discret, et Kagami, talentueux, unissent leurs forces pour défier les légendaires “Générations des Miracles” et mener leur équipe à la victoire.</p>
+</div>
+
+<!-- One Punch Man -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/one-punch-man/" target="_blank">
+        <img src="onepunchman.jpg" alt="One Punch Man">
+    </a>
+    <h2>One Punch Man</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Saitama est un super-héros capable de vaincre n’importe quel ennemi d’un seul coup. Sa vie monotone et ses aventures comiques commencent ici.</p>
+</div>
+
+<!-- All Out -->
+<div class="manga-card" data-category="Sport" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/all-out/" target="_blank">
+        <img src="allout.jpg" alt="All Out">
+    </a>
+    <h2>All Out</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Un anime de rugby où une équipe de lycée apprend le travail d’équipe, la persévérance et la compétition acharnée.</p>
+</div>
+
+<!-- Classroom of the Elite -->
+<div class="manga-card" data-category="Shonen" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/classroom-of-the-elite/" target="_blank">
+        <img src="classroomoftheelite.jpg" alt="Classroom of the Elite">
+    </a>
+    <h2>Classroom of the Elite</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Dans un lycée ultra-compétitif, les étudiants doivent manipuler, intriguer et exceller pour progresser dans le classement social.</p>
+</div>
+
+<!-- Witch Watch -->
+<div class="manga-card" data-category="Fantastique" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/witch-watch/" target="_blank">
+        <img src="witchwatch.jpg" alt="Witch Watch">
+    </a>
+    <h2>Witch Watch</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Morihito et Nico vivent des aventures magiques imprévisibles dans un monde où la magie et l’humour se mélangent.</p>
+</div>
+
+<!-- Air Gear -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/air-gear/" target="_blank">
+        <img src="airgear.jpg" alt="Air Gear">
+    </a>
+    <h2>Air Gear</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Les riders s’affrontent avec des patins motorisés futuristes dans des courses et combats spectaculaires.</p>
+</div>
+
+<!-- Black Clover -->
+<div class="manga-card" data-category="Shonen" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/black-clover/" target="_blank">
+        <img src="blackclover.jpg" alt="Black Clover">
+    </a>
+    <h2>Black Clover</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Asta, né sans magie, vise à devenir le Roi Sorcier aux côtés de son ami Yuno dans un monde magique plein de défis.</p>
+</div>
+
+<!-- My Dress Up Darling -->
+<div class="manga-card" data-category="Romance" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/my-dress-up-darling/" target="_blank">
+        <img src="mydressupdarling.jpg" alt="My Dress Up Darling">
+    </a>
+    <h2>My Dress Up Darling</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Wakana aide Marin à créer des costumes cosplay, découvrant leur passion commune et renforçant leur amitié.</p>
+</div>
+
+<!-- Mission Yozakura Family -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/mission-yozakura-family/" target="_blank">
+        <img src="missionyozakurafamily.jpg" alt="Mission Yozakura Family">
+    </a>
+    <h2>Mission Yozakura Family</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Taiyô rejoint une famille d’espions pour protéger son amie d’enfance et affronter des ennemis redoutables.</p>
+</div>
+
+<!-- Hero Without a Class -->
+<div class="manga-card" data-category="Shonen" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/hero-without-a-class/" target="_blank">
+        <img src="herowithoutaclass.jpg" alt="Hero Without a Class">
+    </a>
+    <h2>Hero Without a Class</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Un héros atypique tente de survivre et de combattre dans un monde où chaque classe a ses avantages uniques.</p>
+</div>
+
+<!-- Tsue Tontsuguri no Wistoria -->
+<div class="manga-card" data-category="Fantastique" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/tsue-to-tsurugi-no-wistoria/" target="_blank">
+        <img src="tsuetontsugurinowistoria.jpg" alt="Tsue Tontsuguri no Wistoria">
+    </a>
+    <h2>Tsue Tontsuguri no Wistoria</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Un jeune héros explore un monde fantastique rempli de mystères, de combats et de créatures incroyables.</p>
+</div>
+
+<!-- The Devil at a Part Timer -->
+<div class="manga-card" data-category="Comédie" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/hataraku-maou-sama/" target="_blank">
+        <img src="thedevilataparttimer.jpg" alt="The Devil at a Part Timer">
+    </a>
+    <h2>The Devil at a Part Timer</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Le roi démon se retrouve dans notre monde et doit travailler à mi-temps tout en planifiant son retour au royaume magique.</p>
+</div>
+
+<!-- The Ice Blade Sorcere -->
+<div class="manga-card" data-category="Fantastique" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/the-iceblade-sorcerer-shall-rule-the-world/" target="_blank">
+        <img src="theicebladesorcere.jpg" alt="The Ice Blade Sorcere">
+    </a>
+    <h2>The Ice Blade Sorcere</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Dans un univers glacé et magique, des sorciers se battent avec des pouvoirs extraordinaires pour protéger leur royaume.</p>
+</div>
+<!-- Dr. Stone -->
+<div class="manga-card" data-category="Shonen" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/dr-stone/" target="_blank">
+        <img src="drstone.jpg" alt="Dr. Stone">
+    </a>
+    <h2>Dr. Stone</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Après qu’un mystérieux phénomène ait transformé toute l’humanité en pierre, Senku, un jeune scientifique, cherche à reconstruire la civilisation avec la science.</p>
+</div>
+
+<!-- Wind Breaker -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/wind-breaker/" target="_blank">
+        <img src="windbreaker.jpg" alt="Wind Breaker">
+    </a>
+    <h2>Wind Breaker</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Shin et son équipe de cyclistes affrontent des défis et des compétitions intenses sur leurs vélos, mêlant vitesse, stratégie et amitié.</p>
+</div>
+
+<!-- Gachaikuta -->
+<div class="manga-card" data-category="Fantastique" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/gachiakuta/" target="_blank">
+        <img src="gachaikuta.jpg" alt="Gachaikuta">
+    </a>
+    <h2>Gachaikuta</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Un jeune protagoniste se retrouve dans un monde fantastique plein de créatures étranges et doit naviguer à travers des aventures imprévisibles et magiques.</p>
+</div>
+
+<!-- Kaiju No. 8 -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/kaiju-n8/" target="_blank">
+        <img src="kaijuno8.jpg" alt="Kaiju No. 8">
+    </a>
+    <h2>Kaiju No. 8</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Kazuma devient un “Kaiju” et doit combattre d’autres monstres pour protéger l’humanité tout en enquêtant sur les mystères qui entourent les Kaiju.</p>
+</div>
+
+<!-- Jojo's Bizarre Adventure -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/jojos-bizarre-adventure/" target="_blank">
+        <img src="jojo.jpg" alt="Jojo">
+    </a>
+    <h2>Jojo's Bizarre Adventure</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Les membres de la famille Joestar affrontent des ennemis surnaturels à travers les générations, chacun avec des pouvoirs uniques appelés “Stands”.</p>
+</div>
+
+<!-- Naruto -->
+<div class="manga-card" data-category="Shonen" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/naruto/" target="_blank">
+        <img src="naruto.jpg" alt="Naruto">
+    </a>
+    <h2>Naruto</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Naruto Uzumaki, un jeune ninja marginalisé, cherche à devenir le Hokage pour être reconnu par son village tout en affrontant des ennemis puissants et en découvrant ses pouvoirs intérieurs.</p>
+</div>
+
+<!-- Dragon Ball -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/dragon-ball/" target="_blank">
+        <img src="dragonball.jpg" alt="Dragon Ball">
+    </a>
+    <h2>Dragon Ball</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Goku et ses amis partent à la recherche des Dragon Balls pour exaucer leurs vœux, affrontant des ennemis puissants et vivant des aventures épiques pleines d’action et d’humour.</p>
+</div>
+<!-- Demon Slayer -->
+<div class="manga-card" data-category="Fantastique" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/demon-slayer/" target="_blank">
+        <img src="demonslayer.jpg" alt="Demon Slayer">
+    </a>
+    <h2>Demon Slayer</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Tanjiro Kamado rejoint les pourfendeurs de démons après que sa famille a été tuée et que sa sœur Nezuko a été transformée en démon, déterminé à la sauver et à venger les siens dans un Japon fantastique plein d’action et d’émotion.</p>
+</div>
+
+<!-- Fullmetal Alchemist -->
+<div class="manga-card" data-category="Aventure" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/fullmetal-alchemist/" target="_blank">
+        <img src="fullmetalalchemist.jpg" alt="Fullmetal Alchemist">
+    </a>
+    <h2>Fullmetal Alchemist</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Les frères Edward et Alphonse Elric parcourent le monde pour trouver la Pierre Philosophale afin de récupérer leurs corps perdus après une transmutation humaine qui a mal tourné, explorant science, sacrifice et fraternité.</p>
+</div>
+
+<!-- Sakamoto Days -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/sakamoto-days/" target="_blank">
+        <img src="sakamotodays.jpg" alt="Sakamoto Days">
+    </a>
+    <h2>Sakamoto Days</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Ancien tueur à gages légendaire devenu épicier et papa, Sakamoto doit reprendre du service quand son passé de mercenaire le rattrape, mêlant action, humour et combat pour protéger sa famille.</p>
+</div>
+
+<!-- Assassination Classroom -->
+<div class="manga-card" data-category="Action" data-lang="fr,jp">
+    <a href="https://anime-sama.si/catalogue/assassination-classroom/" target="_blank">
+        <img src="assassinationclassroom.jpg" alt="Assassination Classroom">
+    </a>
+    <h2>Assassination Classroom</h2>
+    <div class="language-icons">
+        <img src="fr.png" alt="Français">
+        <img src="jp.png" alt="Japonais">
+    </div>
+    <p>Une créature étrange et incroyablement puissante devient professeur d’une classe de élèves marginaux. Leur mission : l’assassiner avant qu’il ne détruise la Terre, tout en apprenant avec lui des leçons inattendues.</p>
+</div>
+
+
+
+        </section>
+    </main>
+
+    <!-- Script recherche et filtres -->
+    <script>
+        function filterMangas() {
+            const input = document.getElementById('searchInput').value.toLowerCase();
+            const mangas = document.getElementsByClassName('manga-card');
+            for (let i = 0; i < mangas.length; i++) {
+                const title = mangas[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+                const lang = mangas[i].dataset.lang ? mangas[i].dataset.lang.toLowerCase() : "";
+                mangas[i].style.display = (title.includes(input) || lang.includes(input)) ? "block" : "none";
+            }
+        }
+
+        function filterCategory(cat) {
+            const mangas = document.getElementsByClassName('manga-card');
+            const input = document.getElementById('searchInput').value.toLowerCase();
+            for (let i = 0; i < mangas.length; i++) {
+                const title = mangas[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+                const lang = mangas[i].dataset.lang ? mangas[i].dataset.lang.toLowerCase() : "";
+                const matchSearch = title.includes(input) || lang.includes(input);
+                const matchCategory = (cat === 'all' || mangas[i].dataset.category === cat);
+                mangas[i].style.display = (matchSearch && matchCategory) ? "block" : "none";
+            }
+            closeInfo();
+        }
+
+        function resetPage() {
+            document.querySelectorAll(".manga-card").forEach(card => card.style.display = "block");
+            document.getElementById("searchInput").value = "";
+            closeInfo();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function toggleInfo() {
+            const box = document.getElementById("infoBox");
+            box.style.display = (box.style.display === "block") ? "none" : "block";
+        }
+
+        function closeInfo() {
+            const box = document.getElementById("infoBox");
+            if (box) box.style.display = "none";
+        }
+    </script>
+</body>
+</html>
